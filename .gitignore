@@ -1,0 +1,11 @@
+spenv/
+__pycache__/
+*.pyc
+
+.streamlit/
+
+.vscode/
+
+Docker Desktop.exe
+
+*.log
